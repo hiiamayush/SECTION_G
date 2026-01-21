@@ -142,3 +142,9 @@ This is ayush kumar yes i am
 
 ---
 
+## Contributor Details
+
+- Name: Sneha Gupta
+- Contribution: Improved README file
+
+---
