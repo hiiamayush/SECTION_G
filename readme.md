@@ -142,3 +142,11 @@ This is ayush kumar yes i am
 
 ---
 
+---
+
+## 🙋 Contributor
+
+- Name: Kritika Tripathi  
+
+
+
