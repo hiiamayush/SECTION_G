@@ -142,3 +142,8 @@ This is ayush kumar yes i am
 
 ---
 
+## contributer details
+- Name: Anchal Singh
+- contribution: Improved README file
+
+---
