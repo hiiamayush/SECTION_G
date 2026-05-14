@@ -142,3 +142,8 @@ This is Ayush Shukla yes i am
 
 ---
 
+## contributer details
+- Name: Anchal Singh
+- contribution: Improved README file
+
+---
