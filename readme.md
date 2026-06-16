@@ -142,3 +142,11 @@ This is Ayush Shukla yes i am
 
 ---
 
+---
+
+## 🙋 Contributor
+
+- Name: Kritika Tripathi  
+
+
+
